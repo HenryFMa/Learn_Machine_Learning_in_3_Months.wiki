@@ -21,3 +21,5 @@
 * Get the textbooks as PDFs
 
 * Handwriting notes strongly recommended
+
+* 2-3 hours undistracted learning everyday
