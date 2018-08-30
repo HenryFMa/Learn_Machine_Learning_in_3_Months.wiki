@@ -19,3 +19,5 @@
 * * HackerNews
 
 * Get the textbooks as PDFs
+
+* Handwriting notes strongly recommended
