@@ -7,4 +7,9 @@
 * * Algorithm and Complexity(15%)
 * * Data Pre-Processing
 
-* 
+* The 3 Months
+* * Month 1: Algorithm and Math
+* * Month 2: Machine Learning
+* * Month 3: Deep Learning
+
+
