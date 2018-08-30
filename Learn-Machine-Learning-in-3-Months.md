@@ -12,4 +12,10 @@
 * * Month 2: Machine Learning
 * * Month 3: Deep Learning
 
+* Keep up with the field
+* * [Youtube Channel](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A)
+* * [ML Sub Reddit](https://www.reddit.com/r/MachineLearning/)
+* * Twitter(Follow the folks)
+* * HackerNews
 
+* Get the textbooks as PDFs
