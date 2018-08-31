@@ -22,4 +22,4 @@
 
 * Handwriting notes strongly recommended
 
-* 2-3 hours undistracted learning everyday
+* 2-3 hours undistracted fast(2X|3X speedup video) learning everyday
